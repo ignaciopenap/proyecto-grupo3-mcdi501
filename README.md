@@ -1,7 +1,7 @@
 # Proyecto — Grupo 3: Estadística Computacional para la Toma de Decisiones (MCDI501)
 
 **Magíster en Ciencia de Datos e Inteligencia Artificial — Universidad Andrés Bello (UNAB)**  
-**Docente:** Dr. Juan Pablo Maidana  
+**Docente:** Dr. Jean Paul Maidana  
 **Integrantes (Grupo 3):**
 - Victoria Álvarez Pinto (`@victoria-eap`)
 - Raúl Hormazábal Figueroa (`@Rulman75`)
@@ -19,6 +19,9 @@
 | `02-diapositivas/` | Presentaciones de apoyo del curso |
 | `03-evaluaciones/formativa-1-eda-inferencia/` | Cuaderno Jupyter (`Formativa1_Framingham_Codigo.ipynb`), figuras y reporte de la **Evaluación Formativa 1** |
 | `03-evaluaciones/sumativa-1-analisis-exploratorio-inferencial/` | Cuaderno Jupyter (`Sumativa1_Framingham_Codigo.ipynb`), figuras y reporte de la **Evaluación Sumativa 1 (20 %)** |
+| `03-evaluaciones/sumativa-2-validacion-simulacion-remuestreo/` | Cuaderno Jupyter (`Sumativa2_Framingham_Codigo.ipynb`), figuras, cifras validadas y reporte de la **Evaluación Sumativa 2 (20 %)** |
+| `03-evaluaciones/formativa-2-modelamiento-predictivo/` | Cuaderno Jupyter (`Formativa2_Framingham_Codigo.ipynb`) y figura de evaluación de la **Evaluación Formativa 2 (0 %)** |
+| `03-evaluaciones/sumativa-3-modelamiento-predictivo-integrado/` | Cuaderno maestro (`Sumativa3_Framingham_Codigo.ipynb`), 5 figuras e informe final integrado PDF de la **Evaluación Sumativa 3 (60 %)** |
 | `04-plantillas/word/` | Plantillas oficiales de informe en formato Word |
 | `data/raw/` | Dataset original `framingham.csv` |
 
